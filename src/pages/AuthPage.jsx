@@ -17,7 +17,7 @@ export default function AuthPage() {
 
   useEffect(() => {
     if (user) {
-      navigate('/dashboard', { replace: true })
+      navigate('/', { replace: true })
     }
   }, [user, navigate])
 
@@ -46,7 +46,7 @@ export default function AuthPage() {
             'Registration successful! Please check your email to confirm your account.'
           )
         } else {
-          navigate('/dashboard', { replace: true })
+          navigate('/', { replace: true })
         }
 
       } else {
@@ -57,7 +57,7 @@ export default function AuthPage() {
 
         if (error) throw error
 
-        navigate('/dashboard', { replace: true })
+        navigate('/', { replace: true })
       }
 
     } catch (error) {
